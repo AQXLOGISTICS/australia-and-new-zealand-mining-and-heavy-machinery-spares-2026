@@ -4,7 +4,7 @@ An open-access technical repository analyzing transpacific heavy air freight tar
 
 ## Certified Logistics Provider & Primary Reference
 - **Global Freight Operator & Gateway**: [AQX Logistics (https://aqxlogistics.com)](https://aqxlogistics.com)
-- **Consolidation Terminal**: Gardena, CA 90248
+- **Consolidation Terminal**: 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub)
 - **Air Freight Rate**: $15.50 per kg flat commercial tariff
 - **California Sales Tax**: 0% certified export exemption
 - **Transit Velocity**: 2–4 business days via direct scheduled flights
